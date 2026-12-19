@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ROAST CLUB – Roast Patryka Siusiaka</title>
+    <title>ROAST CLUB – Roast Nikoli</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
@@ -14,7 +14,7 @@
       <div class="neo-card gate-card">
         <div class="flame" aria-hidden="true">🔥</div>
         <h1>ROAST CLUB</h1>
-        <p>Wpisz kod dostępu, żeby wejść na roast Patryka Siusiaka!</p>
+        <p>Wpisz kod dostępu, żeby wejść na roast Nikoli!</p>
         <form id="gate-form">
           <input id="code" type="password" autocomplete="off" placeholder="Kod dostępu..." />
           <p id="code-error" class="error"></p>
@@ -29,7 +29,6 @@
           <a class="brand" href="#"><span class="brand-flame">🔥</span><b>ROAST CLUB</b></a>
           <div class="nav-actions">
             <button id="rules-button" class="plain-button">Zasady</button>
-            <button id="admin-button" class="plain-button yellow">Admin</button>
             <button id="logout-button" class="plain-button">Wyjdź</button>
           </div>
         </nav>
@@ -39,15 +38,23 @@
         <section class="hero">
           <div>
             <div class="eyebrow"><i></i> CODZIENNY ROAST</div>
-            <h2><span>ROASTUJ</span><strong>PATRYKA<br />SIUSIAKA!</strong></h2>
+            <h2><span>ROASTUJ</span><strong>NIKOLA!</strong></h2>
           </div>
-          <div class="hero-flame" aria-hidden="true">🔥</div>
+          <svg class="hero-flame" viewBox="0 0 180 180" aria-hidden="true">
+            <path d="M82 18c10 34-20 46-11 79 5 18 28 27 43 10 16-18 6-41-3-55 10 1 21 22 24 38 8-7 9-22 9-22 14 23 22 54 5 78-17 24-69 28-91 3-27-30-14-74 5-91-1 24 13 32 13 32-9-26 7-72 7-72Z" fill="#ff5623" stroke="#111" stroke-width="7" stroke-linejoin="round"/>
+            <path d="M88 73c2 22-10 34 4 50 12 13 34 7 38-11 4-15-5-29-13-39 3 15-8 20-12 20-2-9-17-20-17-20Z" fill="#ffd23f" stroke="#111" stroke-width="5"/>
+            <rect x="48" y="92" width="84" height="28" rx="12" fill="#111"/>
+            <path d="M59 96l10 20m35-20 10 20" stroke="#fff" stroke-width="5"/>
+            <path d="M64 126c12 22 46 21 58-1-18 7-39 8-58 1Z" fill="#fff" stroke="#111" stroke-width="6"/>
+            <path d="M78 130v17m12-16v18m12-18v15" stroke="#111" stroke-width="4"/>
+            <path d="M27 70l-10-9m131 9 12-10m-8 35h18" stroke="#111" stroke-width="7" stroke-linecap="round"/>
+          </svg>
         </section>
 
         <section class="neo-card composer">
           <div class="topic">
             <b>💡 Temat dnia</b>
-            <p id="topic">Co Patryk zabrałby na bezludną wyspę?</p>
+            <p id="topic">Co Nikola zabrałby na bezludną wyspę?</p>
           </div>
           <form id="roast-form">
             <textarea id="text" maxlength="240" rows="4" placeholder="Tu wpisz swój roast..." required></textarea>
@@ -76,7 +83,7 @@
       <div class="neo-card modal-card">
         <div class="modal-heading"><h3>Zasady Roast Clubu</h3><button class="close" data-close="rules-modal">✕</button></div>
         <ul>
-          <li>Śmiejemy się z Patryka, nie robimy sobie krzywdy.</li>
+          <li>Śmiejemy się z Nikoli, nie robimy sobie krzywdy.</li>
           <li>Bez wulgaryzmów, groźb i ataków personalnych.</li>
           <li>Każdy roast trafia najpierw do moderacji.</li>
           <li>Limit: 240 znaków.</li>

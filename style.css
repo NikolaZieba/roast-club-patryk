@@ -47,7 +47,7 @@ button { cursor: pointer; }
 .neo-btn:active { transform: translate(2px,2px); box-shadow: 1px 1px 0 var(--ink); }
 .neo-btn.orange { background: var(--orange); color: var(--ink); }
 .neo-btn.yellow { background: var(--yellow); color: var(--ink); }
-.full { width: 100%; padding: 12px; margin-top: 10px; }
+.full { width: 100%; padding: 16px; margin-top: 10px; font-size:20px; }
 
 header {
   position: sticky; top: 0; z-index: 20;
@@ -63,23 +63,23 @@ nav { height: 64px; width: min(720px, calc(100% - 32px)); margin: auto; display:
 .plain-button.yellow { background:var(--yellow); border-color:var(--ink); box-shadow:2px 2px 0 var(--ink); }
 
 main { width:min(720px, calc(100% - 32px)); margin:auto; padding:28px 0 64px; }
-.hero { display:flex; align-items:center; justify-content:space-between; min-height:230px; }
+.hero { display:flex; align-items:center; justify-content:space-between; min-height:270px; overflow:hidden; }
 .eyebrow { display:flex; align-items:center; gap:7px; font-size:12px; font-weight:900; letter-spacing:.08em; }
 .eyebrow i { width:12px; height:12px; border:2px solid var(--ink); border-radius:50%; background:var(--orange); }
-.hero h2 { font-family:"Archivo Black",sans-serif; font-size:clamp(42px, 9vw, 64px); line-height:.95; margin:12px 0 0; }
+.hero h2 { font-family:"Archivo Black",sans-serif; font-size:clamp(52px, 11vw, 74px); line-height:.82; margin:12px 0 0; letter-spacing:-.055em; }
 .hero h2 span, .hero h2 strong { display:block; }
 .hero h2 strong { color:var(--orange); -webkit-text-stroke:2px var(--ink); text-shadow:3px 3px 0 var(--ink); }
-.hero-flame { font-size:clamp(90px, 18vw, 150px); filter: drop-shadow(4px 5px 0 var(--ink)); transform:rotate(-4deg); }
+.hero-flame { width:clamp(150px, 31vw, 210px); height:clamp(150px, 31vw, 210px); flex:none; filter: drop-shadow(3px 4px 0 var(--ink)); transform:rotate(-2deg); }
 
-.composer { padding:20px; border-radius:24px; }
+.composer { padding:24px; border-radius:28px; }
 .topic { border-bottom:2px solid #e5e5e5; padding-bottom:14px; }
-.topic b { font-size:14px; }
-.topic p { margin:8px 0 0; font-weight:700; }
+.topic b { font-size:22px; }
+.topic p { margin:10px 0 14px; font-size:20px; font-weight:600; }
 .composer textarea { width:100%; resize:none; border:0; outline:0; padding:14px 2px 4px; font-size:18px; font-weight:700; background:transparent; }
 .counter { text-align:right; color:#777; font-size:12px; }
-.mode-switch { display:grid; grid-template-columns:1fr 1fr; gap:4px; padding:4px; background:#eee; border:2px solid #ddd; border-radius:16px; margin:10px 0; }
+.mode-switch { display:grid; grid-template-columns:1fr 1fr; gap:10px; padding:8px; background:#f2f2f2; border:0; border-radius:18px; margin:10px 0; }
 .mode-switch button { border:0; border-radius:11px; background:transparent; padding:11px; font-weight:800; color:#555; }
-.mode-switch button.active { background:var(--ink); color:#fff; }
+.mode-switch button.active { background:var(--ink); color:#fff; box-shadow:2px 2px 0 #777; }
 #name { width:100%; border:2px solid var(--ink); border-radius:12px; background:var(--cream); padding:12px; margin-bottom:4px; font-weight:800; }
 .feedback { background:var(--yellow); border:2px solid var(--ink); border-radius:12px; padding:12px; text-align:center; font-weight:800; margin:12px 0 0; }
 

@@ -12,7 +12,7 @@ function getState() {
     if (saved && Array.isArray(saved.roasts)) return saved;
   } catch {}
   return {
-    topic: "Co Patryk zabrałby na bezludną wyspę?",
+    topic: "Co Nikola zabrałby na bezludną wyspę?",
     roasts: []
   };
 }
@@ -36,7 +36,7 @@ function hideModal(id) {
 
 $("#gate-form").addEventListener("submit", event => {
   event.preventDefault();
-  if ($("#code").value.trim().toUpperCase() === "PATRYK123") {
+  if ($("#code").value.trim().toUpperCase() === "NIKOLA123") {
     sessionStorage.setItem("roast-club-unlocked", "true");
     gate.classList.add("hidden");
     app.classList.remove("hidden");
