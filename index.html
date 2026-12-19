@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ROAST CLUB – Roast Patryka Siusiaka</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div id="gate" class="gate">
+      <div class="neo-card gate-card">
+        <div class="flame" aria-hidden="true">🔥</div>
+        <h1>ROAST CLUB</h1>
+        <p>Wpisz kod dostępu, żeby wejść na roast Patryka Siusiaka!</p>
+        <form id="gate-form">
+          <input id="code" type="password" autocomplete="off" placeholder="Kod dostępu..." />
+          <p id="code-error" class="error"></p>
+          <button class="neo-btn orange" type="submit">Wejdź 🔥</button>
+        </form>
+      </div>
+    </div>
+
+    <div id="app" class="hidden">
+      <header>
+        <nav>
+          <a class="brand" href="#"><span class="brand-flame">🔥</span><b>ROAST CLUB</b></a>
+          <div class="nav-actions">
+            <button id="rules-button" class="plain-button">Zasady</button>
+            <button id="admin-button" class="plain-button yellow">Admin</button>
+            <button id="logout-button" class="plain-button">Wyjdź</button>
+          </div>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div>
+            <div class="eyebrow"><i></i> CODZIENNY ROAST</div>
+            <h2><span>ROASTUJ</span><strong>PATRYKA<br />SIUSIAKA!</strong></h2>
+          </div>
+          <div class="hero-flame" aria-hidden="true">🔥</div>
+        </section>
+
+        <section class="neo-card composer">
+          <div class="topic">
+            <b>💡 Temat dnia</b>
+            <p id="topic">Co Patryk zabrałby na bezludną wyspę?</p>
+          </div>
+          <form id="roast-form">
+            <textarea id="text" maxlength="240" rows="4" placeholder="Tu wpisz swój roast..." required></textarea>
+            <div class="counter"><span id="count">0 / 240</span></div>
+            <div class="mode-switch">
+              <button id="anon-mode" class="active" type="button">🕶 Anonim</button>
+              <button id="name-mode" type="button">👤 Z imieniem</button>
+            </div>
+            <input id="name" class="hidden" maxlength="30" placeholder="Twoje imię lub ksywka..." />
+            <button id="submit" class="neo-btn orange full" type="submit">Wyślij roast 🚀</button>
+          </form>
+          <p id="feedback" class="feedback hidden"></p>
+        </section>
+
+        <section class="board-section">
+          <div class="board-heading">
+            <h3>Tablica roastów <span id="approved-count">0</span></h3>
+            <button id="refresh" class="plain-button refresh" aria-label="Odśwież">↻</button>
+          </div>
+          <div id="board" class="board"></div>
+        </section>
+      </main>
+    </div>
+
+    <div id="rules-modal" class="modal hidden">
+      <div class="neo-card modal-card">
+        <div class="modal-heading"><h3>Zasady Roast Clubu</h3><button class="close" data-close="rules-modal">✕</button></div>
+        <ul>
+          <li>Śmiejemy się z Patryka, nie robimy sobie krzywdy.</li>
+          <li>Bez wulgaryzmów, groźb i ataków personalnych.</li>
+          <li>Każdy roast trafia najpierw do moderacji.</li>
+          <li>Limit: 240 znaków.</li>
+        </ul>
+        <button class="neo-btn yellow full" data-close="rules-modal">Jasne, lecimy! 🚀</button>
+      </div>
+    </div>
+
+    <div id="admin-modal" class="modal hidden">
+      <div class="neo-card modal-card admin-card">
+        <div class="modal-heading yellow-heading"><h3>Panel Admina</h3><button class="close" data-close="admin-modal">✕</button></div>
+        <div id="admin-login" class="admin-login">
+          <p>Wpisz PIN, aby moderować roasty i temat dnia.</p>
+          <form id="pin-form">
+            <input id="pin" type="password" inputmode="numeric" maxlength="8" placeholder="PIN" />
+            <p id="pin-error" class="error"></p>
+            <button class="neo-btn orange full" type="submit">Odblokuj panel</button>
+          </form>
+        </div>
+        <div id="admin-dashboard" class="hidden">
+          <div class="admin-tabs">
+            <button class="active" data-tab="pending">Oczekujące</button>
+            <button data-tab="approved">Tablica</button>
+            <button data-tab="topic">Temat dnia</button>
+          </div>
+          <div id="pending-list" class="admin-list"></div>
+          <div id="approved-list" class="admin-list hidden"></div>
+          <div id="topic-panel" class="topic-panel hidden">
+            <textarea id="topic-input" maxlength="160" rows="3"></textarea>
+            <button id="save-topic" class="neo-btn yellow full" type="button">Zapisz temat</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="/app.js"></script>
+  </body>
+</html>
